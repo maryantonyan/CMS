@@ -361,3 +361,14 @@ MigrationBackup/
 
 # Fody - auto-generated XML schema
 FodyWeavers.xsd
+
+# Build folders
+*.exe
+*.ipch
+*.tlog
+*.idb
+*.o
+
+# Debug and release folders
+Debug/
+Release/
