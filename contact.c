@@ -94,7 +94,7 @@ Contact *removeContact(Contact *list, int *size, const int index) {
 * @param list: array of contacts
 * @param size: number of registered contacts
 * @param name: contact name string
-* @return index of the contact matching the name
+* @return index of the contact matching the name, -1 if not found
 */
 int searchContactByName(const Contact *list, const int size) {
     char name[MAX_NAME_LEN] = { 0 };
@@ -118,7 +118,7 @@ int searchContactByName(const Contact *list, const int size) {
 * @param list: array of contacts
 * @param size: number of registered contacts
 * @param phone: phone number string
-* @return index of the contact matching the phone
+* @return index of the contact matching the phone, , -1 if not found
 */
 int searchContactByPhone(const Contact *list, const int size) {
     char phone[MAX_PHONE_LEN] = { 0 };

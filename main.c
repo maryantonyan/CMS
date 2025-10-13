@@ -8,8 +8,9 @@ int main() {
     Contact *list = NULL;
     int size = 0;
     int choice = 0;
+    int running = 1;
 
-    do {
+    while (running) {
         displayMenu();
         choice = getValidChoice();
         switch (choice) {
@@ -42,7 +43,7 @@ int main() {
                 int index = 0;
                 index = searchContactByPhone(list, size);
                 if (index != -1 && list) {
-                    printf("====== Contact info ======\n");
+                    printf("\n====== Contact info ======\n");
                     showContact(&list[index]);
                 }
                 break;
@@ -78,13 +79,11 @@ int main() {
                 break;
             }
             case 9: {
-                free(list);
-                list = NULL;
                 printf("Exiting...\n");
-                return 0;
+                running = 0;
             }
         }
-    } while (1);
+    }
 
     free(list);
     list = NULL;

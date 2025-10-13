@@ -1,5 +1,7 @@
 #pragma once
 
+#include <stdbool.h>
+
 #define MAX_NAME_LEN 50
 #define MAX_PHONE_LEN 15
 #define MAX_EMAIL_LEN 50

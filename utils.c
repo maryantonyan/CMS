@@ -8,6 +8,7 @@
  * @param str: input buffer
  * @param maxSize: buffer max size
  * @param prompt: message to be printed before user input
+ * @param allowEmpty: parameter indicating whether empty strings are allowed or not
  */
 void getValidString(char str[], const int maxSize, const char prompt[], bool allowEmpty) {
 	while (1) {
